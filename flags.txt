@@ -1,2 +1,2 @@
-new-checkout=off
+new-checkout=on
 dark-mode=off
