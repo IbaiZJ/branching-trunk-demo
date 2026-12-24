@@ -1,0 +1,2 @@
+new-checkout=off
+dark-mode=off
